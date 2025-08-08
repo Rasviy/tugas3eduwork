@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #007BFF;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+            padding: 20px;
+            background: white;
+        }
+
+        .hero img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .about,
+        .portfolio {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        .about .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .about .item {
+            background: #f0f8ff;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .portfolio .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .portfolio img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        
+        @media (max-width: 768px) {
+            .hero {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Brand</h1>
+    <nav>
+        <a href="#about">Biodata</a>
+        <a href="#portfolio">Portofolio</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Selamat Datang di Website Saya</h2>
+        <p>Ini adalah contoh header dengan deskripsi singkat.</p>
+        <button style="padding:10px; background:#007BFF; color:white; border:none; border-radius:5px; cursor:pointer;">
+            Pelajari Lebih Lanjut
+        </button>
+    </div>
+    <div>
+        <img src="img/Screenshot (105).png" alt="Foto Profil">
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>A brief introduction about myself</p>
+    <div class="grid">
+        <div class="item"><b>Full Name:</b> Dodi</div>
+        <div class="item"><b>Education:</b> S1 Informatika</div>
+        <div class="item"><b>Pekerjaan:</b> Programmer</div>
+        <div class="item"><b>Contact:</b> dodi@example.com</div>
+        <div class="item"><b>Hobi:</b> Membaca, Coding</div>
+        <div class="item"><b>Alamat:</b> Jakarta</div>
+    </div>
+</section>
+
+<section class="portfolio" id="portfolio">
+    <h2>Portofolio</h2>
+    <div class="grid">
+        <div>
+            <img src="img/Screenshot (105).png" alt="Proyek 1">
+            <p>Proyek 1 - Deskripsi proyek 1</p>
+        </div>
+        <div>
+            <img src="img/Screenshot (105).png" alt="Proyek 2">
+            <p>Proyek 2 - Deskripsi proyek 2</p>
+        </div>
+        <div>
+            <img src="img/Screenshot (105).png" alt="Proyek 3">
+            <p>Proyek 3 - Deskripsi proyek 3</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2024 Dodi. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
